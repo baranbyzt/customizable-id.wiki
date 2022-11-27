@@ -1,0 +1,1 @@
+This package is intended to provide a fast and customizable structure for various encryption operations. There are 4 different structures for encryption: symbols, numbers, lowercase and uppercase letters. With these, you have an unlimited number of options, since there will be encryption of variable length.
